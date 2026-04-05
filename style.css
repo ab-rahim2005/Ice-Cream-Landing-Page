@@ -687,3 +687,292 @@ body {
     justify-content: center;
   }
 }
+
+
+/* ========== RESPONSIVE CODE FOR MOBILE & TABLET ========== */
+
+/* Tablet (768px to 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    padding: 0 24px;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-image img {
+    width: 380px;
+  }
+  
+  .cards-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .section-header h2 {
+    font-size: 2.2rem;
+  }
+  
+  .promo-content-new h3 {
+    font-size: 1.6rem;
+  }
+  
+  .new-price {
+    font-size: 2.2rem;
+  }
+  
+  .footer-row {
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  /* Container */
+  .container {
+    padding: 0 20px;
+  }
+  
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .nav-links a {
+    margin-left: 0;
+    font-size: 0.9rem;
+  }
+  
+  /* Hero Section */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 0;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .btn-group {
+    justify-content: center;
+  }
+  
+  .btn-primary, .btn-outline {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+  
+  .hero-image img {
+    width: 280px;
+  }
+  
+  /* Section Headers */
+  .section-header {
+    margin: 50px 0 30px;
+  }
+  
+  .section-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .section-header h2:after {
+    width: 50px;
+    height: 3px;
+  }
+  
+  /* Cards Grid */
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .ice-card {
+    padding: 1.2rem;
+  }
+  
+  .ice-card h3 {
+    font-size: 1.4rem;
+  }
+  
+  .price {
+    font-size: 1.3rem;
+  }
+  
+  .card-img {
+    width: 120px;
+    height: 120px;
+  }
+  
+  /* Promo Banner */
+  .promo-banner-new {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+    margin: 30px 0;
+  }
+  
+  .promo-image-new {
+    flex-basis: auto;
+    max-width: 160px;
+    margin-bottom: 0.5rem;
+  }
+  
+  .promo-badge {
+    top: -5px;
+    right: -5px;
+    font-size: 0.6rem;
+    padding: 3px 10px;
+  }
+  
+  .promo-content-new h3 {
+    font-size: 1.4rem;
+  }
+  
+  .promo-content-new p {
+    font-size: 0.9rem;
+  }
+  
+  .price-offer {
+    justify-content: center;
+  }
+  
+  .old-price {
+    font-size: 1.1rem;
+  }
+  
+  .new-price {
+    font-size: 1.8rem;
+  }
+  
+  .per-scoop {
+    font-size: 0.9rem;
+  }
+  
+  .promo-btn-new {
+    padding: 12px 28px;
+    font-size: 0.9rem;
+  }
+  
+  /* Subscribe Section */
+  .subscribe-section {
+    padding: 2rem 1.5rem;
+    margin: 30px 0 50px;
+  }
+  
+  .subscribe-section h3 {
+    font-size: 1.6rem;
+  }
+  
+  .subscribe-section p {
+    font-size: 0.9rem;
+  }
+  
+  .subscribe-form {
+    flex-direction: column;
+    gap: 12px;
+    max-width: 100%;
+  }
+  
+  .subscribe-form input {
+    padding: 12px 18px;
+    font-size: 0.9rem;
+    width: 100%;
+  }
+  
+  .subscribe-form button {
+    padding: 12px 20px;
+    width: 100%;
+  }
+  
+  .discount-message {
+    font-size: 0.85rem;
+    padding: 8px 16px;
+  }
+  
+  /* Footer */
+  .mid-footer {
+    margin-top: 40px;
+    padding: 35px 0 0;
+    border-radius: 20px 20px 0 0;
+  }
+  
+  .footer-container {
+    padding: 0 20px;
+  }
+  
+  .footer-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding-bottom: 30px;
+  }
+  
+  .footer-col {
+    min-width: 100%;
+  }
+  
+  .footer-logo {
+    font-size: 1.6rem;
+  }
+  
+  .footer-desc {
+    font-size: 0.85rem;
+    max-width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+  
+  .footer-col h4 {
+    display: inline-block;
+  }
+  
+  .footer-col h4:after {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+  }
+  
+  .footer-col ul li {
+    text-align: center;
+  }
+  
+  .footer-col ul li a:hover {
+    padding-left: 0;
+  }
+  
+  .contact-list li {
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  
+  .footer-bottom {
+    padding: 15px 0;
+    font-size: 0.75rem;
+  }
+}
